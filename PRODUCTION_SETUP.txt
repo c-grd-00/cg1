@@ -1,0 +1,8 @@
+SCAM ALERT — PRODUCTION CHECKLIST
+
+Site URL: https://c-grd-00.github.io/cg/
+
+1) Contact form: contact.html still contains the Formspree placeholder YOUR_FORM_ID. Create a Formspree form and replace it with your real endpoint before accepting reports.
+2) Test navigation, article links, contact form validation, and mobile layouts after deployment.
+3) The /hidden/ archive is unlisted and marked noindex/nofollow, but it is NOT private or password-protected. Anyone who knows its URL can open it.
+4) The site is static GitHub Pages; it does not run a live scam scanner or store submissions itself.
